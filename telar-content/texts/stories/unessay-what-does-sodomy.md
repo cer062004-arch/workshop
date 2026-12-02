@@ -1,0 +1,5 @@
+---
+title: "What Does 'Sodomy' Mean Within This Historical Context?"
+---
+
+The defintion of sodomy was not as specific to same-sex (usually male) intercourse then as it is today. In general, the Spanish Empire labelled sodomy as a sexual act that is _Contra Natura_ or, against nature. This concept is directly tied to the strict Catholic practice and belief that sex should be strictly reproductive. Therefore, overly-pleasurable sex, or not intended for reproduction, could be considered sodomy. Heterosexual intercourse where the woman is not a passive participant could be considered sodomy. This broader definition expands our understanding of how Catholic Spain viewed what 'moral' sex was and was not. It is worth noting, that while this definition is much more expansive than our modern understanding of the word, sodomy did absolutely refer to same-sex intercourse (Carvajal, 53).

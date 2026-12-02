@@ -1,0 +1,5 @@
+---
+title: "How Does This Differ in the Peninsula?"
+---
+
+Within Iberian Spain, xenophobic fears of sodomy are often targeted towards foriegners, either European or African. There is a specific fear that Spanish men and boys will be sodomized, and thus feminized, by these foriegners (Berco, 31). This fear is reflected in the sentencing of those gound guilty of sodomy. Even though Moriscos only took up 12% of those accused (in a study involving sample sizes from Aragonese court records ranging from 1575-1614), they had the highest likelyhood of being executed, at 34%. The next highest rate of execution was found with Other Spaniards, at 10.81% (Berco, 110). From these statistics, it is clear that visibly foriegn individuals were more likely to be executed for sodomy than those who are not. This is the same kind of rhetoric used with Native Americans in the Spanish colonies. Rather, the source of the fear was different: in Iberia, the prominent fear was the sodomization of Christian boys/men. In the Americas, the fear was the societal corruption that could result from such actions (Goldberg, 48).

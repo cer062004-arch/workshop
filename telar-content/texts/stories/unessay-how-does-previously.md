@@ -1,0 +1,5 @@
+---
+title: "How Does Previously Mentioned Xenophobia Influence Spanish Perceptions of Indigenous Sodomy?  "
+---
+
+In Spain and its Latin American Colonies, it was feared that the crime of sodomy could be a contagion to society, and the accused were prosecuted as such. However, perceptions of Indiginous sodomites were different than that of Spanish sodomites. Sodomy became a stereotype for Native Americans, similar to cannibalism, "human sacrifices, and anything diabolical" (Carvajal, 9). For Indiginous men, there was an emphasis on the subversion of gender roles, specifically the 'effeminate' man, which was deemed contra natura and a violation of the natural order. This is why the description of the Indiginous men cross-dressing is particularly damning in their case. Even if they were not engaging in any activity, their self-feminization was enough to warrant prosecution. The fear was that this de-masculanization could possibly corrupt the Spanish norms associated with traditional masculinity. The harsh punishment depicted in this image seems to be a way for the Spanish government to force Spanish gender roles and sexual expectations onto Indignous populations.
