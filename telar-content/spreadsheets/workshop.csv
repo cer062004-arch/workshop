@@ -1,0 +1,5 @@
+step,object,x,y,zoom,page,question,answer,alt_text,layer1_button,layer1_content,layer2_button,layer2_content,clip_start,clip_end,loop
+paso,objeto,x,y,zoom,pagina,pregunta,respuesta,texto_alt,boton1,contenido1,boton2,contenido2,inicio_clip,fin_clip,bucle
+1,guaman-poma-nueva,0.5395818508089006,0.5062393816098443,0.9,,Take a moment to consider this image...what do you notice?,,,,,,,,,
+2,guaman-poma-nueva,0.5112875372704803,0.5424710459916317,2.550098231827112,,Does this woman look familiar?,Her clothing and positioning seems to be depicting this indigenous woman as Mary.,,Is this intentional?,workshop-mary.md,Go deeper,workshop-who-is-mary.md,,,
+3,guaman-poma-nueva,0.5112875372704803,0.5424710459916317,2.550098231827112,,I am testing,askjdfwoeijthu;asoejkgg,,Learn more,workshop-what-is-inquisition.md,Go deeper,workshop-what-kind-of.md,,,
